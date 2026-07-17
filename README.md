@@ -1,44 +1,129 @@
 # Jashwanth Badugu
 
-Software and AI engineering portfolio focused on practical, explainable systems: local AI runtimes, compliance workflows, safety evaluation, full-stack operations tools, and user-facing prototypes.
+## Software and AI engineer building practical, testable workflow systems
 
-## About
+I build local-AI tools, full-stack platforms, automation workflows, and applied data products with explicit security and integration boundaries. My strongest work combines Python or TypeScript services with usable interfaces, meaningful tests, architecture documentation, and honest demonstrations.
 
-I build systems that connect clear interfaces to testable backend services, with particular interest in AI orchestration, policy and safety boundaries, workflow automation, data-backed applications, and cross-platform product development. The projects below are presented with honest status labels, reproducible setup notes, architecture documentation, and known limitations.
+**Start here:** [NiyamGuard](https://github.com/badugujashwanth-create/NiyamGuard) · [NIRA](https://github.com/badugujashwanth-create/NIRA) · [Social Media Control Center](https://github.com/badugujashwanth-create/social-media-control-center)
+
+**Contact:** [GitHub profile](https://github.com/badugujashwanth-create) · [Portfolio repository](https://github.com/badugujashwanth-create/badugujashwanth-create)
+
+## Current technical focus
+
+- Explainable AI-assisted workflows with auditable decision boundaries
+- Local-first assistants and permissioned automation
+- Full-stack operational tools with reproducible setup and CI
+- Security-conscious demos using synthetic data instead of unsafe external actions
 
 ## Featured projects
 
-| Project | What it demonstrates | Stack | Demo | Status |
-|---|---|---|---|---|
-| [NiyamGuard AI](https://github.com/badugujashwanth-create/NiyamGuard) | Explainable policy compliance and citizen-service workflows using synthetic pilot data | React, FastAPI, SQLAlchemy, Python ML | [Video](https://github.com/badugujashwanth-create/NiyamGuard/blob/portfolio-polish/docs/demo/demo.webm) | MVP |
-| [ShadowOps Safety Lab](https://github.com/badugujashwanth-create/shadowops-hackathon) | Policy-constrained agent decisions, replayable scenarios, evidence, and adapter evaluation | Python, FastAPI, React, Qwen adapter | [Video](https://github.com/badugujashwanth-create/shadowops-hackathon/blob/portfolio-polish/docs/demo/demo.webm) | Experimental |
-| [NIRA Local AI Assistant](https://github.com/badugujashwanth-create/NIRA) | Local-first planning, specialist agents, permissioned automation, and optional llama.cpp inference | Python, pytest, local LLM tooling | [Video](https://github.com/badugujashwanth-create/NIRA/blob/portfolio-polish/docs/demo/demo.webm) | Active development |
-| [Social Media Control Center](https://github.com/badugujashwanth-create/Social-Media-management-) | Full-stack scheduling, analytics, OAuth boundaries, and connector architecture | Next.js, FastAPI, PostgreSQL, Redis | [Video](https://github.com/badugujashwanth-create/Social-Media-management-/blob/portfolio-polish/docs/demo/demo.webm) | MVP |
-| [WorkHub OS](https://github.com/badugujashwanth-create/Work_OS) | Role-based workplace operations across tasks, attendance, collaboration, and reporting | Next.js, Express, MongoDB, Socket.IO | [Video](https://github.com/badugujashwanth-create/Work_OS/blob/portfolio-polish/docs/demo/demo.webm) | Active development |
-| [Zettalogix Migration Suite](https://github.com/badugujashwanth-create/sharepoint) | Operator UI and Electron shell for configuring and monitoring migration jobs | React, TypeScript, Vite, Electron | [Video](https://github.com/badugujashwanth-create/sharepoint/blob/portfolio-polish/docs/demo/demo.webm) | Prototype · [live frontend](https://sharepoint-one.vercel.app) |
+### 1. NiyamGuard
 
-## Technical skills represented here
+**Problem:** Policy changes can leave citizen portals, forms, and guidance out of sync.
 
-- **Languages:** Python, TypeScript, JavaScript, Dart, Rust, SQL
+**Solution:** A synthetic government-service sandbox that extracts policy changes, requires review, checks connected systems for drift, and explains verified rules to citizens.
+
+**Stack:** React, FastAPI, SQLAlchemy, Python, scikit-learn
+
+**Status:** MVP / pilot prototype
+
+**Strongest evidence:** 286 automated tests across backend and frontend with explicit sandbox boundaries.
+
+[Repository](https://github.com/badugujashwanth-create/NiyamGuard) · [Demo video](https://github.com/badugujashwanth-create/NiyamGuard/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/NiyamGuard/blob/main/docs/architecture.md) · [Case study](https://github.com/badugujashwanth-create/NiyamGuard/blob/main/docs/CASE_STUDY.md)
+
+### 2. NIRA Local AI Assistant
+
+**Problem:** General assistants often hide tool permissions and depend on remote services.
+
+**Solution:** A local-first Python runtime with planning, specialist agents, explicit permission checks, memory, and optional llama.cpp inference.
+
+**Stack:** Python, pytest, local LLM tooling, llama.cpp integration
+
+**Status:** Active development
+
+**Strongest evidence:** 32 passing tests around the core runtime and permissioned automation design.
+
+[Repository](https://github.com/badugujashwanth-create/NIRA) · [Demo video](https://github.com/badugujashwanth-create/NIRA/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/NIRA/blob/main/docs/ARCHITECTURE.md) · [Case study](https://github.com/badugujashwanth-create/NIRA/blob/main/docs/CASE_STUDY.md)
+
+### 3. Social Media Control Center
+
+**Problem:** Social publishing workflows fragment content, schedules, provider connections, and analytics across tools.
+
+**Solution:** A full-stack control center for composing and scheduling content through connector boundaries, background workers, and explicit OAuth configuration.
+
+**Stack:** Next.js, FastAPI, PostgreSQL, Redis/RQ, TypeScript, Python
+
+**Status:** MVP
+
+**Strongest evidence:** 11 API workflow tests plus a clean frontend lint and production build.
+
+[Repository](https://github.com/badugujashwanth-create/social-media-control-center) · [Demo video](https://github.com/badugujashwanth-create/social-media-control-center/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/social-media-control-center/blob/main/docs/ARCHITECTURE.md) · [Case study](https://github.com/badugujashwanth-create/social-media-control-center/blob/main/docs/CASE_STUDY.md)
+
+### 4. Cricket Intelligence System
+
+**Problem:** Generative cricket assistants can produce plausible but unsupported statistics.
+
+**Solution:** A web client and Express API that classify questions, normalize cricket entities, compute dataset-grounded responses, and fail honestly when optional retrieval data is unavailable.
+
+**Stack:** React, Express, Node.js, local datasets, optional Chroma retrieval
+
+**Status:** Tested prototype
+
+**Strongest evidence:** 19 regression cases covering routing, normalization, validation, typed responses, startup, and degraded retrieval.
+
+[API repository](https://github.com/badugujashwanth-create/cricket-chatbot-api) · [Web repository](https://github.com/badugujashwanth-create/cricket-chatbot-web) · [API demo video](https://github.com/badugujashwanth-create/cricket-chatbot-api/blob/main/docs/demo/demo.webm) · [Web demo video](https://github.com/badugujashwanth-create/cricket-chatbot-web/blob/main/docs/demo/demo.webm)
+
+### 5. Heart Analysis
+
+**Problem:** Health-risk models can produce opaque results that are easy to overstate.
+
+**Solution:** An educational Flutter and Flask application that presents risk exploration, explanations, history, and reports with a clear non-medical disclaimer.
+
+**Stack:** Flutter, Dart, Flask, SQLAlchemy, Python
+
+**Status:** Educational MVP
+
+**Strongest evidence:** 28 tests across backend and clients, clean backend checks, and a verified Flutter web build.
+
+[Repository](https://github.com/badugujashwanth-create/heart-analysis) · [Demo video](https://github.com/badugujashwanth-create/heart-analysis/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/heart-analysis/blob/main/docs/ARCHITECTURE.md)
+
+### 6. Zettalogix Migration Suite
+
+**Problem:** Migration operators need a clear interface for configuring and monitoring content-migration jobs.
+
+**Solution:** React and Electron clients with a recruiter-safe synthetic mode that exercises connections, job creation, start/pause state, history, settings, and CSV reporting without external services.
+
+**Stack:** React, TypeScript, Vite, Electron, Supabase client
+
+**Status:** Frontend prototype; backend and workers are external
+
+**Strongest evidence:** Two state-machine tests prove the synthetic path makes no live network calls; the typechecked production build and live frontend are verified.
+
+[Repository](https://github.com/badugujashwanth-create/zettalogix-migration-suite) · [Live frontend](https://sharepoint-one.vercel.app/login?demo=1) · [Demo video](https://github.com/badugujashwanth-create/zettalogix-migration-suite/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/zettalogix-migration-suite/blob/main/docs/ARCHITECTURE.md)
+
+## Technical strengths
+
+- **Languages:** Python, TypeScript, JavaScript, Dart, SQL
 - **Frontend:** React, Next.js, Vite, Flutter, Tailwind CSS
 - **Backend:** FastAPI, Flask, Express, REST APIs, Socket.IO
-- **Data:** PostgreSQL, MongoDB, SQLite, SQLAlchemy, Supabase, Firebase
+- **Data and services:** PostgreSQL, MongoDB, SQLite, SQLAlchemy, Redis, Supabase, Firebase
 - **AI and automation:** local LLM integration, retrieval workflows, agent orchestration, policy evaluation, synthetic datasets
-- **Engineering practice:** pytest, Vitest, Flutter tests, ESLint, Ruff, CI workflows, Docker, architecture and security documentation
+- **Engineering practice:** pytest, Node test runner, Vitest, Flutter tests, ESLint, Ruff, type checking, CI, architecture and security documentation
 
-## Current focus
+## Engineering practices visible here
 
-- Making AI-assisted workflows easier to audit and test
-- Designing safe boundaries around automation and external integrations
-- Improving reproducibility, CI coverage, and visual demos across this portfolio
+- Reproducible setup and environment examples without committed secrets
+- Automated tests and CI focused on business logic, state transitions, and security boundaries
+- Explicit status, known limitations, ownership, and external dependencies
+- Real application or terminal videos with captions
+- Architecture and troubleshooting material for technical review
 
-## Project index
+## Complete public project portfolio
 
-| Category | Projects |
-|---|---|
-| AI, policy, and safety | [NiyamGuard](https://github.com/badugujashwanth-create/NiyamGuard), [ShadowOps](https://github.com/badugujashwanth-create/shadowops-hackathon), [NIRA](https://github.com/badugujashwanth-create/NIRA), [Neutro](https://github.com/badugujashwanth-create/Neutro) |
-| Full-stack products | [Social Media Control Center](https://github.com/badugujashwanth-create/Social-Media-management-), [WorkHub OS](https://github.com/badugujashwanth-create/Work_OS), [Zettalogix Migration Suite](https://github.com/badugujashwanth-create/sharepoint) |
-| Mobile and applied data | [ParkAlert India](https://github.com/badugujashwanth-create/Parking-Alert-), [HeartAnalysis](https://github.com/badugujashwanth-create/Heart-Stock-Analysis) |
-| Conversational and consumer web | [Cricket Chatbot frontend](https://github.com/badugujashwanth-create/Cricket_chatbot_frontend), [Cricket Chatbot backend](https://github.com/badugujashwanth-create/Cricket_chatbot_Backend), [HYD VNTG](https://github.com/badugujashwanth-create/thrifty_vintagegarag) |
+- **AI and automation:** [NiyamGuard](https://github.com/badugujashwanth-create/NiyamGuard), [NIRA](https://github.com/badugujashwanth-create/NIRA), [Neutro](https://github.com/badugujashwanth-create/Neutro)
+- **Full-stack products:** [Social Media Control Center](https://github.com/badugujashwanth-create/social-media-control-center), [WorkHub OS](https://github.com/badugujashwanth-create/workhub-os), [Zettalogix Migration Suite](https://github.com/badugujashwanth-create/zettalogix-migration-suite)
+- **Applied data and mobile:** [Heart Analysis](https://github.com/badugujashwanth-create/heart-analysis), [ParkAlert India](https://github.com/badugujashwanth-create/Parking-Alert-)
+- **Conversational and consumer web:** [Cricket Chatbot Web](https://github.com/badugujashwanth-create/cricket-chatbot-web), [Cricket Intelligence API](https://github.com/badugujashwanth-create/cricket-chatbot-api), [HYD VNTG Storefront](https://github.com/badugujashwanth-create/hyd-vntg-storefront)
+- **Collaborative / experimental:** [ShadowOps fork](https://github.com/badugujashwanth-create/shadowops-hackathon) — retained with explicit upstream and contribution attribution; not selected as a flagship pin.
 
-Project statuses describe the checked repositories; they do not imply production deployment or support commitments.
+ParkAlert remains on a Firebase security-verification hold. Project statuses describe checked repository evidence and do not imply production support commitments.

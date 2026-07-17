@@ -6,7 +6,9 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 
 **Start here:** [NiyamGuard](https://github.com/badugujashwanth-create/NiyamGuard) · [NIRA](https://github.com/badugujashwanth-create/NIRA) · [Social Media Control Center](https://github.com/badugujashwanth-create/social-media-control-center)
 
-**Contact:** [GitHub profile](https://github.com/badugujashwanth-create) · [Portfolio repository](https://github.com/badugujashwanth-create/badugujashwanth-create)
+**Portfolio:** [Systems in Motion — live site](https://jashwanth-portfolio-ten.vercel.app) · [Source and verification](https://github.com/badugujashwanth-create/jashwanth-portfolio)
+
+**Contact:** [GitHub profile](https://github.com/badugujashwanth-create)
 
 ## Current technical focus
 

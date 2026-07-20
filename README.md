@@ -4,7 +4,7 @@
 
 I build local-AI tools, full-stack platforms, automation workflows, and applied data products with explicit security and integration boundaries. My strongest work combines Python or TypeScript services with usable interfaces, meaningful tests, architecture documentation, and honest demonstrations.
 
-**Start here:** [NiyamGuard](https://github.com/badugujashwanth-create/NiyamGuard) · [NIRA](https://github.com/badugujashwanth-create/NIRA) · [Social Media Control Center](https://github.com/badugujashwanth-create/social-media-control-center)
+**Start here:** [NIRA](https://github.com/badugujashwanth-create/NIRA) · [NiyamGuard](https://github.com/badugujashwanth-create/NiyamGuard) · [Zettalogix Migration Suite](https://github.com/badugujashwanth-create/zettalogix-migration-suite)
 
 **Portfolio:** [Systems in Motion — live site](https://jashwanth-portfolio-ten.vercel.app) · [Source and verification](https://github.com/badugujashwanth-create/jashwanth-portfolio)
 
@@ -27,11 +27,11 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 
 **Stack:** React, FastAPI, SQLAlchemy, Python, scikit-learn
 
-**Status:** MVP / pilot prototype
+**Status:** v1.1.0 released synthetic pilot prototype
 
-**Strongest evidence:** 286 automated tests across backend and frontend with explicit sandbox boundaries.
+**Strongest evidence:** 243 backend tests and 60 frontend tests, a verified full-stack build, and an accepted 5:37 walkthrough with explicit sandbox boundaries.
 
-[Repository](https://github.com/badugujashwanth-create/NiyamGuard) · [Demo video](https://github.com/badugujashwanth-create/NiyamGuard/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/NiyamGuard/blob/main/docs/architecture.md) · [Case study](https://github.com/badugujashwanth-create/NiyamGuard/blob/main/docs/CASE_STUDY.md)
+[Repository](https://github.com/badugujashwanth-create/NiyamGuard) · [v1.1.0 release](https://github.com/badugujashwanth-create/NiyamGuard/releases/tag/v1.1.0) · [Demo video](https://github.com/badugujashwanth-create/NiyamGuard/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/NiyamGuard/blob/main/docs/architecture.md) · [Case study](https://github.com/badugujashwanth-create/NiyamGuard/blob/main/docs/CASE_STUDY.md)
 
 ### 2. NIRA Local AI Assistant
 
@@ -41,25 +41,25 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 
 **Stack:** Python, pytest, local LLM tooling, llama.cpp integration
 
-**Status:** Active development
+**Status:** v0.5.0 released local-first prototype
 
-**Strongest evidence:** 32 passing tests around the core runtime and permissioned automation design.
+**Strongest evidence:** 51 passing tests, clean dependency and complete-history secret scans, isolated package installation, and an accepted 5:40 permission-boundary walkthrough.
 
-[Repository](https://github.com/badugujashwanth-create/NIRA) · [Demo video](https://github.com/badugujashwanth-create/NIRA/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/NIRA/blob/main/docs/ARCHITECTURE.md) · [Case study](https://github.com/badugujashwanth-create/NIRA/blob/main/docs/CASE_STUDY.md)
+[Repository](https://github.com/badugujashwanth-create/NIRA) · [v0.5.0 release](https://github.com/badugujashwanth-create/NIRA/releases/tag/v0.5.0) · [Demo video](https://github.com/badugujashwanth-create/NIRA/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/NIRA/blob/main/docs/ARCHITECTURE.md) · [Case study](https://github.com/badugujashwanth-create/NIRA/blob/main/docs/CASE_STUDY.md)
 
 ### 3. Social Media Control Center
 
 **Problem:** Social publishing workflows fragment content, schedules, provider connections, and analytics across tools.
 
-**Solution:** A full-stack control center for composing and scheduling content through connector boundaries, background workers, and explicit OAuth configuration.
+**Solution:** A full-stack control center for composing, scheduling, and reviewing content through a deterministic simulated-provider workflow with explicit connector boundaries.
 
 **Stack:** Next.js, FastAPI, PostgreSQL, Redis/RQ, TypeScript, Python
 
-**Status:** MVP
+**Status:** v1.0.0 released local simulated-provider prototype
 
-**Strongest evidence:** 11 API workflow tests plus a clean frontend lint and production build.
+**Strongest evidence:** 19 API tests, a clean Next.js lint and production export, dependency audits, and an accepted 4:05 end-to-end walkthrough.
 
-[Repository](https://github.com/badugujashwanth-create/social-media-control-center) · [Demo video](https://github.com/badugujashwanth-create/social-media-control-center/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/social-media-control-center/blob/main/docs/ARCHITECTURE.md) · [Case study](https://github.com/badugujashwanth-create/social-media-control-center/blob/main/docs/CASE_STUDY.md)
+[Repository](https://github.com/badugujashwanth-create/social-media-control-center) · [v1.0.0 release](https://github.com/badugujashwanth-create/social-media-control-center/releases/tag/v1.0.0) · [Demo video](https://github.com/badugujashwanth-create/social-media-control-center/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/social-media-control-center/blob/main/docs/ARCHITECTURE.md) · [Case study](https://github.com/badugujashwanth-create/social-media-control-center/blob/main/docs/CASE_STUDY.md)
 
 ### 4. Cricket Intelligence System
 
@@ -79,15 +79,15 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 
 **Problem:** Health-risk models can produce opaque results that are easy to overstate.
 
-**Solution:** An educational Flutter and Flask application that presents risk exploration, explanations, history, and reports with a clear non-medical disclaimer.
+**Solution:** An educational Flutter and Flask application that presents an uncalibrated heuristic score, explanations, opt-in local history, and what-if exploration using a deterministic synthetic profile.
 
 **Stack:** Flutter, Dart, Flask, SQLAlchemy, Python
 
-**Status:** Educational MVP
+**Status:** v1.0.0 released educational prototype
 
-**Strongest evidence:** 28 tests across backend and clients, clean backend checks, and a verified Flutter web build.
+**Strongest evidence:** 19 backend tests, 2 Flutter widget tests, 2 Chromium workflows, a verified production web build, and an accepted 4:17 walkthrough.
 
-[Repository](https://github.com/badugujashwanth-create/heart-analysis) · [Demo video](https://github.com/badugujashwanth-create/heart-analysis/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/heart-analysis/blob/main/docs/ARCHITECTURE.md)
+[Repository](https://github.com/badugujashwanth-create/heart-analysis) · [v1.0.0 release](https://github.com/badugujashwanth-create/heart-analysis/releases/tag/v1.0.0) · [Demo video](https://github.com/badugujashwanth-create/heart-analysis/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/heart-analysis/blob/main/docs/ARCHITECTURE.md)
 
 ### 6. Zettalogix Migration Suite
 
@@ -97,11 +97,11 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 
 **Stack:** React, TypeScript, Vite, Electron, Supabase client
 
-**Status:** Frontend prototype; backend and workers are external
+**Status:** v0.3.0 released frontend prototype; backend and workers are external
 
-**Strongest evidence:** Two state-machine tests prove the synthetic path makes no live network calls; the typechecked production build and live frontend are verified.
+**Strongest evidence:** 7 web tests and 2 desktop boundary tests prove the synthetic path makes no live network calls; the production builds, live frontend, and accepted 5:40 walkthrough are verified.
 
-[Repository](https://github.com/badugujashwanth-create/zettalogix-migration-suite) · [Live frontend](https://sharepoint-one.vercel.app/login?demo=1) · [Demo video](https://github.com/badugujashwanth-create/zettalogix-migration-suite/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/zettalogix-migration-suite/blob/main/docs/ARCHITECTURE.md)
+[Repository](https://github.com/badugujashwanth-create/zettalogix-migration-suite) · [v0.3.0 release](https://github.com/badugujashwanth-create/zettalogix-migration-suite/releases/tag/v0.3.0) · [Live frontend](https://sharepoint-one.vercel.app/login?demo=1) · [Demo video](https://github.com/badugujashwanth-create/zettalogix-migration-suite/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/zettalogix-migration-suite/blob/main/docs/ARCHITECTURE.md)
 
 ## Technical strengths
 

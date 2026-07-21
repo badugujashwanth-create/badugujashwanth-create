@@ -31,7 +31,7 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 
 **Strongest evidence:** 243 backend tests and 60 frontend tests, a verified full-stack build, and an accepted 5:37 walkthrough with explicit sandbox boundaries.
 
-[Repository](https://github.com/badugujashwanth-create/NiyamGuard) · [v1.1.0 release](https://github.com/badugujashwanth-create/NiyamGuard/releases/tag/v1.1.0) · [Demo video](https://github.com/badugujashwanth-create/NiyamGuard/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/NiyamGuard/blob/main/docs/architecture.md) · [Case study](https://github.com/badugujashwanth-create/NiyamGuard/blob/main/docs/CASE_STUDY.md)
+[Repository](https://github.com/badugujashwanth-create/NiyamGuard) · [v1.1.0 release](https://github.com/badugujashwanth-create/NiyamGuard/releases/tag/v1.1.0) · [Case study + playback](https://jashwanth-portfolio-ten.vercel.app/work/niyamguard/) · [MP4](https://jashwanth-portfolio-ten.vercel.app/media/niyamguard/demo.mp4) · [WebM](https://jashwanth-portfolio-ten.vercel.app/media/niyamguard/demo.webm) · [Captions](https://jashwanth-portfolio-ten.vercel.app/media/niyamguard/demo-captions.vtt) · [Architecture](https://github.com/badugujashwanth-create/NiyamGuard/blob/main/docs/architecture.md) · [Repository case study](https://github.com/badugujashwanth-create/NiyamGuard/blob/main/docs/CASE_STUDY.md)
 
 ### 2. NIRA Local AI Assistant
 
@@ -45,7 +45,7 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 
 **Strongest evidence:** 51 passing tests, clean dependency and complete-history secret scans, isolated package installation, and an accepted 5:40 permission-boundary walkthrough.
 
-[Repository](https://github.com/badugujashwanth-create/NIRA) · [v0.5.0 release](https://github.com/badugujashwanth-create/NIRA/releases/tag/v0.5.0) · [Demo video](https://github.com/badugujashwanth-create/NIRA/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/NIRA/blob/main/docs/ARCHITECTURE.md) · [Case study](https://github.com/badugujashwanth-create/NIRA/blob/main/docs/CASE_STUDY.md)
+[Repository](https://github.com/badugujashwanth-create/NIRA) · [v0.5.0 release](https://github.com/badugujashwanth-create/NIRA/releases/tag/v0.5.0) · [Case study + playback](https://jashwanth-portfolio-ten.vercel.app/work/nira/) · [MP4](https://jashwanth-portfolio-ten.vercel.app/media/nira/demo.mp4) · [WebM](https://jashwanth-portfolio-ten.vercel.app/media/nira/demo.webm) · [Captions](https://jashwanth-portfolio-ten.vercel.app/media/nira/demo-captions.vtt) · [Architecture](https://github.com/badugujashwanth-create/NIRA/blob/main/docs/ARCHITECTURE.md) · [Repository case study](https://github.com/badugujashwanth-create/NIRA/blob/main/docs/CASE_STUDY.md)
 
 ### 3. Social Media Control Center
 
@@ -59,7 +59,7 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 
 **Strongest evidence:** 19 API tests, a clean Next.js lint and production export, dependency audits, and an accepted 4:05 end-to-end walkthrough.
 
-[Repository](https://github.com/badugujashwanth-create/social-media-control-center) · [v1.0.0 release](https://github.com/badugujashwanth-create/social-media-control-center/releases/tag/v1.0.0) · [Demo video](https://github.com/badugujashwanth-create/social-media-control-center/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/social-media-control-center/blob/main/docs/ARCHITECTURE.md) · [Case study](https://github.com/badugujashwanth-create/social-media-control-center/blob/main/docs/CASE_STUDY.md)
+[Repository](https://github.com/badugujashwanth-create/social-media-control-center) · [v1.0.0 release](https://github.com/badugujashwanth-create/social-media-control-center/releases/tag/v1.0.0) · [Case study + playback](https://jashwanth-portfolio-ten.vercel.app/work/social-media-control-center/) · [MP4](https://jashwanth-portfolio-ten.vercel.app/media/social-media-control-center/demo.mp4) · [WebM](https://jashwanth-portfolio-ten.vercel.app/media/social-media-control-center/demo.webm) · [Captions](https://jashwanth-portfolio-ten.vercel.app/media/social-media-control-center/demo-captions.vtt) · [Architecture](https://github.com/badugujashwanth-create/social-media-control-center/blob/main/docs/ARCHITECTURE.md) · [Repository case study](https://github.com/badugujashwanth-create/social-media-control-center/blob/main/docs/CASE_STUDY.md)
 
 ### 4. Cricket Intelligence System
 
@@ -73,7 +73,7 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 
 **Strongest evidence:** The API passes 19 deterministic routing cases plus 5 HTTP integration tests. The web client passes 3 Playwright workflows, a production build, and a clean dependency audit while keeping unavailable data explicit.
 
-[API repository](https://github.com/badugujashwanth-create/cricket-chatbot-api) · [v1.0.3 API release](https://github.com/badugujashwanth-create/cricket-chatbot-api/releases/tag/v1.0.3) · [Web repository](https://github.com/badugujashwanth-create/cricket-chatbot-web) · [v1.0.0 web release](https://github.com/badugujashwanth-create/cricket-chatbot-web/releases/tag/v1.0.0) · [API demo video](https://github.com/badugujashwanth-create/cricket-chatbot-api/blob/main/docs/demo/demo.webm)
+[API repository](https://github.com/badugujashwanth-create/cricket-chatbot-api) · [v1.0.3 API release](https://github.com/badugujashwanth-create/cricket-chatbot-api/releases/tag/v1.0.3) · [Web repository](https://github.com/badugujashwanth-create/cricket-chatbot-web) · [v1.0.0 web release](https://github.com/badugujashwanth-create/cricket-chatbot-web/releases/tag/v1.0.0) · [Case study + playback](https://jashwanth-portfolio-ten.vercel.app/work/cricket-intelligence/) · [MP4](https://jashwanth-portfolio-ten.vercel.app/media/cricket-api/demo.mp4) · [WebM](https://jashwanth-portfolio-ten.vercel.app/media/cricket-api/demo.webm) · [Captions](https://jashwanth-portfolio-ten.vercel.app/media/cricket-api/demo-captions.vtt)
 
 ### 5. Heart Analysis
 
@@ -87,7 +87,7 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 
 **Strongest evidence:** 19 backend tests, 2 Flutter widget tests, 2 Chromium workflows, a verified production web build, and an accepted 4:17 walkthrough.
 
-[Repository](https://github.com/badugujashwanth-create/heart-analysis) · [v1.0.0 release](https://github.com/badugujashwanth-create/heart-analysis/releases/tag/v1.0.0) · [Demo video](https://github.com/badugujashwanth-create/heart-analysis/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/heart-analysis/blob/main/docs/ARCHITECTURE.md)
+[Repository](https://github.com/badugujashwanth-create/heart-analysis) · [v1.0.0 release](https://github.com/badugujashwanth-create/heart-analysis/releases/tag/v1.0.0) · [Case study + playback](https://jashwanth-portfolio-ten.vercel.app/work/heart-analysis/) · [MP4](https://jashwanth-portfolio-ten.vercel.app/media/heart-analysis/demo.mp4) · [WebM](https://jashwanth-portfolio-ten.vercel.app/media/heart-analysis/demo.webm) · [Captions](https://jashwanth-portfolio-ten.vercel.app/media/heart-analysis/demo-captions.vtt) · [Architecture](https://github.com/badugujashwanth-create/heart-analysis/blob/main/docs/ARCHITECTURE.md)
 
 ### 6. Zettalogix Migration Suite
 
@@ -101,7 +101,7 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 
 **Strongest evidence:** 7 web tests and 2 desktop boundary tests prove the synthetic path makes no live network calls; the production builds, live frontend, and accepted 5:40 walkthrough are verified.
 
-[Repository](https://github.com/badugujashwanth-create/zettalogix-migration-suite) · [v0.3.0 release](https://github.com/badugujashwanth-create/zettalogix-migration-suite/releases/tag/v0.3.0) · [Live frontend](https://sharepoint-one.vercel.app/login?demo=1) · [Demo video](https://github.com/badugujashwanth-create/zettalogix-migration-suite/blob/main/docs/demo/demo.webm) · [Architecture](https://github.com/badugujashwanth-create/zettalogix-migration-suite/blob/main/docs/ARCHITECTURE.md)
+[Repository](https://github.com/badugujashwanth-create/zettalogix-migration-suite) · [v0.3.0 release](https://github.com/badugujashwanth-create/zettalogix-migration-suite/releases/tag/v0.3.0) · [Live frontend](https://sharepoint-one.vercel.app/login?demo=1) · [Case study + playback](https://jashwanth-portfolio-ten.vercel.app/work/zettalogix-migration-suite/) · [MP4](https://jashwanth-portfolio-ten.vercel.app/media/zettalogix/demo.mp4) · [WebM](https://jashwanth-portfolio-ten.vercel.app/media/zettalogix/demo.webm) · [Captions](https://jashwanth-portfolio-ten.vercel.app/media/zettalogix/demo-captions.vtt) · [Architecture](https://github.com/badugujashwanth-create/zettalogix-migration-suite/blob/main/docs/ARCHITECTURE.md)
 
 ## Technical strengths
 

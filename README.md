@@ -69,11 +69,11 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 
 **Stack:** React, Express, Node.js, local datasets, optional Chroma retrieval
 
-**Status:** API v1.0.1 released; web client remains an unreleased development build
+**Status:** API v1.0.2 and web client v1.0.0 released
 
-**Strongest evidence:** 19 deterministic routing cases plus 5 HTTP integration tests covering startup, archive isolation, typed degradation, provider failure, CORS, headers, and request-size protection.
+**Strongest evidence:** The API passes 19 deterministic routing cases plus 5 HTTP integration tests. The web client passes 3 Playwright workflows, a production build, and a clean dependency audit while keeping unavailable data explicit.
 
-[API repository](https://github.com/badugujashwanth-create/cricket-chatbot-api) · [v1.0.1 API release](https://github.com/badugujashwanth-create/cricket-chatbot-api/releases/tag/v1.0.1) · [Web repository](https://github.com/badugujashwanth-create/cricket-chatbot-web) · [API demo video](https://github.com/badugujashwanth-create/cricket-chatbot-api/blob/main/docs/demo/demo.webm) · [Web demo video](https://github.com/badugujashwanth-create/cricket-chatbot-web/blob/main/docs/demo/demo.webm)
+[API repository](https://github.com/badugujashwanth-create/cricket-chatbot-api) · [v1.0.2 API release](https://github.com/badugujashwanth-create/cricket-chatbot-api/releases/tag/v1.0.2) · [Web repository](https://github.com/badugujashwanth-create/cricket-chatbot-web) · [v1.0.0 web release](https://github.com/badugujashwanth-create/cricket-chatbot-web/releases/tag/v1.0.0) · [API demo video](https://github.com/badugujashwanth-create/cricket-chatbot-api/blob/main/docs/demo/demo.webm)
 
 ### 5. Heart Analysis
 

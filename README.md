@@ -128,4 +128,9 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 - **Conversational and consumer web:** [Cricket Chatbot Web](https://github.com/badugujashwanth-create/cricket-chatbot-web), [Cricket Intelligence API](https://github.com/badugujashwanth-create/cricket-chatbot-api), [HYD VNTG Storefront](https://github.com/badugujashwanth-create/hyd-vntg-storefront)
 - **Collaborative / experimental:** [ShadowOps fork](https://github.com/badugujashwanth-create/shadowops-hackathon) — retained with explicit upstream and contribution attribution; not selected as a flagship pin.
 
-ParkAlert remains on a Firebase security-verification hold. Project statuses describe checked repository evidence and do not imply production support commitments.
+## Verification-held candidates
+
+- **ParkAlert:** a complete local QR-to-alert-to-resolution simulation with 5 tests and a 3:08 narrated walkthrough. [Candidate PR #3](https://github.com/badugujashwanth-create/parkalert-india/pull/3) is deliberately unmerged and unreleased until Firebase ownership, rules, restrictions, App Check, billing, and provider configuration are verified. [Case study](https://jashwanth-portfolio-ten.vercel.app/work/parking-alert/) · [MP4](https://jashwanth-portfolio-ten.vercel.app/media/parkalert/demo.mp4) · [Captions](https://jashwanth-portfolio-ten.vercel.app/media/parkalert/demo-captions.vtt)
+- **ShadowOps:** an attributed collaborative fork with a reproducible local evaluation workflow, 40 backend tests, frontend verification, and a 3:20 narrated walkthrough. [Candidate PR #2](https://github.com/badugujashwanth-create/shadowops-hackathon/pull/2) is deliberately unmerged and unreleased until contributor, ownership, licensing, upstream, and model/CUDA evidence gates pass. [Case study](https://jashwanth-portfolio-ten.vercel.app/work/shadowops/) · [MP4](https://jashwanth-portfolio-ten.vercel.app/media/shadowops/demo.mp4) · [Captions](https://jashwanth-portfolio-ten.vercel.app/media/shadowops/demo-captions.vtt)
+
+Project statuses describe checked repository evidence and do not imply production support commitments.

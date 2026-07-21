@@ -69,11 +69,11 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 
 **Stack:** React, Express, Node.js, local datasets, optional Chroma retrieval
 
-**Status:** Tested prototype
+**Status:** API v1.0.1 released; web client remains an unreleased development build
 
-**Strongest evidence:** 19 regression cases covering routing, normalization, validation, typed responses, startup, and degraded retrieval.
+**Strongest evidence:** 19 deterministic routing cases plus 5 HTTP integration tests covering startup, archive isolation, typed degradation, provider failure, CORS, headers, and request-size protection.
 
-[API repository](https://github.com/badugujashwanth-create/cricket-chatbot-api) · [Web repository](https://github.com/badugujashwanth-create/cricket-chatbot-web) · [API demo video](https://github.com/badugujashwanth-create/cricket-chatbot-api/blob/main/docs/demo/demo.webm) · [Web demo video](https://github.com/badugujashwanth-create/cricket-chatbot-web/blob/main/docs/demo/demo.webm)
+[API repository](https://github.com/badugujashwanth-create/cricket-chatbot-api) · [v1.0.1 API release](https://github.com/badugujashwanth-create/cricket-chatbot-api/releases/tag/v1.0.1) · [Web repository](https://github.com/badugujashwanth-create/cricket-chatbot-web) · [API demo video](https://github.com/badugujashwanth-create/cricket-chatbot-api/blob/main/docs/demo/demo.webm) · [Web demo video](https://github.com/badugujashwanth-create/cricket-chatbot-web/blob/main/docs/demo/demo.webm)
 
 ### 5. Heart Analysis
 
@@ -124,7 +124,7 @@ I build local-AI tools, full-stack platforms, automation workflows, and applied 
 
 - **AI and automation:** [NiyamGuard](https://github.com/badugujashwanth-create/NiyamGuard), [NIRA](https://github.com/badugujashwanth-create/NIRA), [Neutro](https://github.com/badugujashwanth-create/Neutro)
 - **Full-stack products:** [Social Media Control Center](https://github.com/badugujashwanth-create/social-media-control-center), [WorkHub OS](https://github.com/badugujashwanth-create/workhub-os), [Zettalogix Migration Suite](https://github.com/badugujashwanth-create/zettalogix-migration-suite)
-- **Applied data and mobile:** [Heart Analysis](https://github.com/badugujashwanth-create/heart-analysis), [ParkAlert India](https://github.com/badugujashwanth-create/Parking-Alert-)
+- **Applied data and mobile:** [Heart Analysis](https://github.com/badugujashwanth-create/heart-analysis), [ParkAlert India](https://github.com/badugujashwanth-create/parkalert-india)
 - **Conversational and consumer web:** [Cricket Chatbot Web](https://github.com/badugujashwanth-create/cricket-chatbot-web), [Cricket Intelligence API](https://github.com/badugujashwanth-create/cricket-chatbot-api), [HYD VNTG Storefront](https://github.com/badugujashwanth-create/hyd-vntg-storefront)
 - **Collaborative / experimental:** [ShadowOps fork](https://github.com/badugujashwanth-create/shadowops-hackathon) — retained with explicit upstream and contribution attribution; not selected as a flagship pin.
 
